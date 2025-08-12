@@ -1,0 +1,101 @@
+/* Reseteo básico y fuente */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #141414;
+    color: #fff;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Contenedor del formulario */
+.form-container {
+    background-color: rgba(0, 0, 0, 0.75);
+    padding: 60px 68px 40px;
+    border-radius: 4px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.form-title {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 28px;
+}
+
+/* Estilos para los campos de entrada y etiquetas */
+.form-control {
+    margin-bottom: 20px;
+}
+
+.form-control label {
+    display: block;
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #a3a3a3;
+}
+
+.form-control input[type="text"],
+.form-control input[type="url"] {
+    width: 100%;
+    padding: 16px 20px;
+    border: none;
+    border-radius: 4px;
+    background-color: #333;
+    color: #fff;
+    font-size: 1rem;
+    outline: none;
+}
+
+.form-control input[type="text"]::placeholder,
+.form-control input[type="url"]::placeholder {
+    color: #8c8c8c;
+}
+
+.form-control input[type="text"]:focus,
+.form-control input[type="url"]:focus {
+    background-color: #444;
+}
+
+/* Estilos para el campo de subida de archivo (file) */
+.file-input-container {
+    /* Aquí podrías agregar un estilo para el contenedor si es necesario */
+}
+
+.file-input-container input[type="file"] {
+    color: #fff;
+}
+
+/* Estilos para el botón de envío */
+.btn-submit {
+    width: 100%;
+    padding: 16px;
+    background-color: #e50914; /* Color rojo de Netflix */
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-submit:hover {
+    background-color: #f40612; /* Un rojo un poco más claro al pasar el mouse */
+}
+
+/* Estilos para el enfoque */
+.form-control input:focus, .btn-submit:focus {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+}
